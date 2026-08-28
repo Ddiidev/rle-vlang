@@ -10,5 +10,5 @@ Ele dá continuidade a uma implementação antiga: [Ddiidev/rle](https://github.
 
 ```bash
 v run main.v -c arquivo
-v run main.v arquivo.rle
+v run main.v -d arquivo.rle
 ```
